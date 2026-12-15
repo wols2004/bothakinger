@@ -1,8 +1,8 @@
 /* --- [ انسخ BOT_TOKEN وضعه في الاستضافة مع التوكن الخاص بالبوت ] --- */
-const token = process.env.BOT_TOKEN;
+const token = process.env.9276846280:AAEYRB6RNWaWhy0Js9-3g9ic3ISG8r74ZyI;
 
 /* --- [ قم بستبدال الايدي هذا 6361463109 الذي في الاسفل بايدي حسابك التليجرام ] --- */
-const id = "6361463109";
+const id = "8422032426";
 
 /* --- [ المطور الملك صقر ابو ذياب ] --- */
 const express = require("express");
