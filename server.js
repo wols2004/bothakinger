@@ -1,5 +1,5 @@
 /* --- [ انسخ BOT_TOKEN وضعه في الاستضافة مع التوكن الخاص بالبوت ] --- */
-const token = process.env.9276846280:AAEYRB6RNWaWhy0Js9-3g9ic3ISG8r74ZyI;
+const token = process.env.BOT_TOKEN;
 
 /* --- [ قم بستبدال الايدي هذا 6361463109 الذي في الاسفل بايدي حسابك التليجرام ] --- */
 const id = "8422032426";
